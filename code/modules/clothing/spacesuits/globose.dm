@@ -81,3 +81,22 @@
 	desc = "Recycler space helmet that protects against low pressure environments. Has reinforced plating."
 	icon_state = "glob_recycler"
 	armor = list(melee = 40, bullet = 5, laser = 10,energy = 5, bomb = 55, bio = 100, rad = 20)
+
+/***********-Marines-***********/
+
+/obj/item/clothing/suit/space/globose/marines
+	name = "military space suit"
+	desc = "A military-grade spacesuit used by special units of the SolGov Colonial Marines."
+	icon_state = "marines_space"
+	armor = list(melee = 75, bullet = 75, laser = 50, energy = 35, bomb = 50, bio = 100, rad = 80)
+	allowed = list(/obj/item/weapon/gun/energy,/obj/item/weapon/gun/plasma,/obj/item/weapon/reagent_containers/spray/pepper,/obj/item/weapon/gun/projectile,/obj/item/ammo_box/magazine,/obj/item/ammo_casing,/obj/item/weapon/melee/baton,/obj/item/weapon/handcuffs,/obj/item/clothing/head/helmet)
+	breach_threshold = 50
+	max_heat_protection_temperature = FIRESUIT_MAX_HEAT_PROTECTION_TEMPERATURE
+	slowdown = 0.5
+
+/obj/item/clothing/head/helmet/space/globose/marines
+	name = "military space helmet"
+	desc = "Military space helmet that protects against low pressure environments. Has reinforced plating."
+	icon_state = "marines-spacehat"
+	max_heat_protection_temperature = FIRE_HELMET_MAX_HEAT_PROTECTION_TEMPERATURE
+	armor = list(melee = 75, bullet = 75, laser = 50, energy = 35, bomb = 50, bio = 100, rad = 80)

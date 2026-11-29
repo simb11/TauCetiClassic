@@ -513,8 +513,8 @@
 	overlay = "krinkov-mag"
 
 /obj/item/ammo_box/magazine/dmr
-	name = "magazine (7.74mm)"
-	cases = list("магазин (7.74мм)", "магазина (7.74мм)", "магазину (7.74мм)", "магазин (7.74мм)", "магазином (7.74мм)", "магазине (7.74мм)")
+	name = "GI FAL magazine (5.56mm)"
+	cases = list("магазин (5.56мм)", "магазина (5.56мм)", "магазину (5.56мм)", "магазин (5.56мм)", "магазином (5.56мм)", "магазине (5.56мм)")
 	icon_state = "dmr"
 	origin_tech = "combat=3"
 	ammo_type = /obj/item/ammo_casing/a556

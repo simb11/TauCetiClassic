@@ -502,17 +502,22 @@
 	flags_inv = HIDEJUMPSUIT
 	siemens_coefficient = 0.4
 
-/obj/item/clothing/suit/armor/vest/aux
-	icon_state = "aux_armor"
-	armor = list(melee = 40, bullet = 60, laser = 30, energy = 15, bomb = 60, bio = 0, rad = 0)
-
 /obj/item/clothing/suit/armor/vest/marines_light
 	name = "light infantry armor"
+	desc = "Лёгкий бронежилет ККП, даёт высокую мобильность, но низкую защиту."
 	icon_state = "armor_surplus_1"
 	armor = list(melee = 45, bullet = 45, laser = 20, energy = 20, bomb = 25, bio = 0, rad = 0)
 
+/obj/item/clothing/suit/armor/vest/marines_light/aux
+	name = "auxillairy officer armor vest"
+	desc = "Лёгкий бронежилет ККП, даёт высокую мобильность, но низкую защиту. Этот экземпляр имеет современные противобаллистические бронепластины и чёрный окрас."
+	icon_state = "aux_armor"
+	armor = list(melee = 45, bullet = 60, laser = 20, energy = 20, bomb = 25, bio = 0, rad = 0)
+
+
 /obj/item/clothing/suit/armor/vest/marines_medium
 	name = "medium infantry armor"
+	desc = "Стандартная пехотная броня ККП, закрывающая от пуль и клинков почти всё тело."
 	icon_state = "surplus_fullbody"
 	armor = list(melee = 50, bullet = 50, laser = 25, energy = 25, bomb = 30, bio = 0, rad = 0)
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
@@ -521,17 +526,30 @@
 
 /obj/item/clothing/suit/armor/vest/marines_medium/sniper
 	name = "recon armor"
+	desc = "Тактическая броня из сверхпрочных легкосплавных полимеров, неплохо защищает и почти не сковывает движений."
 	icon_state = "marines_sniper_armor"
-	armor = list(melee = 50, bullet = 50, laser = 25, energy = 25, bomb = 30, bio = 0, rad = 0)
-	body_parts_covered = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
-	pierce_protection = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
 	slowdown = 0
+
+/obj/item/clothing/suit/armor/vest/marines_medium/sniper/atom_init()
+	. = ..()
+	flags = HEAR_TALK
+	var/obj/item/weapon/storage/internal/pockets
+	pockets = new/obj/item/weapon/storage/internal(src)
+	pockets.set_slots(slots = 5, slot_size = SIZE_TINY)
 
 /obj/item/clothing/suit/armor/vest/marines_heavy
 	name = "heavy infantry armor"
+	desc = "Тяжёлая пехотная броня ККП, эта громоздкая броня позволяет бойцу пережить пулемётную очередь."
 	icon_state = "marinad"
 	item_state = "marinad_armor"
 	armor = list(melee = 75, bullet = 75, laser = 50, energy = 35, bomb = 50, bio = 0, rad = 0)
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
 	pierce_protection = UPPER_TORSO|LOWER_TORSO|ARMS|LEGS
 	slowdown = 0.5
+
+/obj/item/clothing/suit/armor/vest/marines_heavy/blastsuit
+	name = "Blast armor"
+	desc = "Тяжёлый бронекомплект, обеспечивающий превосходную защиту от всевозможных (но не космических) угроз - в особенности от взрывов и осколков."
+	icon_state = "blastsuit"
+	item_state = "blastsuit"
+	armor = list(melee = 75, bullet = 90, laser = 50, energy = 35, bomb = 100, bio = 80, rad = 0)

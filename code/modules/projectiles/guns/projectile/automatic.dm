@@ -315,7 +315,7 @@
 
 /obj/item/weapon/gun/projectile/automatic/fal
 	name = "GI FAL-S"
-	desc = "Тяжёлая полуавтоматическая винтовка под калибр 5.56 от 'Гефест Индастриз'. Обладает интегрированным прицелом."
+	desc = "Тяжёлая полуавтоматическая винтовка калибра 5.56мм сделанная 'Гефест Индастриз'™. Обладает интегрированным прицелом."
 	initial_mag = /obj/item/ammo_box/magazine/dmr
 	suitable_mags = list(/obj/item/ammo_box/magazine/dmr)
 	w_class = SIZE_NORMAL
@@ -329,6 +329,17 @@
 /obj/item/weapon/gun/projectile/automatic/fal/atom_init()
 	. = ..()
 	AddComponent(/datum/component/zoom, 9, TRUE)
+
+/obj/item/weapon/gun/projectile/automatic/fal/auto
+	name = "GI FAL-S HPFA"
+	desc = "Тяжёлая автоматическая винтовка калибра 5.56мм сделанная 'Гефест Индастриз'™. Надёжное штурмовое оружие, идеально подходящее для тактических операций."
+	icon_state = "autodmr"
+	item_state = "autodmr"
+	fire_delay = 4
+
+/obj/item/weapon/gun/projectile/automatic/fal/auto/atom_init()
+	. = ..()
+	AddComponent(/datum/component/automatic_fire, fire_delay)
 
 /obj/item/weapon/gun/projectile/automatic/drozd
 	name = "OTs-114 assault rifle"

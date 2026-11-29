@@ -200,6 +200,24 @@
 	desc = "Spectrum alloy helmet. Lightweight and ready for action."
 	icon_state = "marinad"
 	item_state = "marinad_helmet"
+	armor = list(melee = 75, bullet = 75, laser = 50, energy = 35, bomb = 50, bio = 0, rad = 0)
+
+/obj/item/clothing/head/helmet/tactical/marinad/light //just resprite
+	icon_state = "surplus_helmet"
+
+/obj/item/clothing/head/helmet/tactical/marinad/mechpilot
+	name = "MechPilot hat"
+	desc = "Sturdy kevlar hat in protective colors, issued to CM MechPilots."
+	icon_state = "mechpilot"
+	render_flags = parent_type::render_flags | HIDE_ALL_HAIR
+
+/obj/item/clothing/head/helmet/tactical/marinad/blasthat
+	icon_state = "blasthat"
+	desc = "Reinforced kevlar helmet. Provides excellent protection against both bullets and explosions."
+	armor = list(melee = 75, bullet = 75, laser = 50, energy = 35, bomb = 100, bio = 0, rad = 0)
+	flags = HEADCOVERSEYES|HEADCOVERSMOUTH
+	render_flags = parent_type::render_flags | HIDE_ALL_HAIR
+	flags_inv = HIDEMASK|HIDEEARS|HIDEEYES
 
 /obj/item/clothing/head/helmet/tactical/marinad/leader
 	name = "marine beret"
@@ -207,8 +225,8 @@
 	icon_state = "beret_marinad"
 
 /obj/item/clothing/head/helmet/tactical/marinad/commanding_officer
-	name = "marine beret"
-	desc = "Sturdy kevlar beret in protective colors, issued to low-ranking NTCM officers."
+	name = "commander beret"
+	desc = "Sturdy kevlar beret in protective colors, issued to NTCM officers."
 	icon_state = "beret_comm_officer"
 
 /obj/item/clothing/head/helmet/tactical/marinad/qm

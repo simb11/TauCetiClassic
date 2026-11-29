@@ -2519,6 +2519,7 @@
 #include "code\modules\skills\skillsets\cargo.dm"
 #include "code\modules\skills\skillsets\civilian.dm"
 #include "code\modules\skills\skillsets\engineering.dm"
+#include "code\modules\skills\skillsets\event_marines.dm"
 #include "code\modules\skills\skillsets\medical.dm"
 #include "code\modules\skills\skillsets\misc.dm"
 #include "code\modules\skills\skillsets\roles.dm"

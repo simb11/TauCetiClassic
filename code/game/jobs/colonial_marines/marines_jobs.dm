@@ -15,7 +15,7 @@
 	idtype = /obj/item/weapon/card/id/gold
 	access = list() 			//See get_access()
 	outfit = /datum/outfit/job/commanding_officer
-	skillsets = list("Captain" = /datum/skillset/captain)
+	skillsets = list("CO" = /datum/skillset/commanding_officer)
 
 /datum/job/colonial_marines_event/comm_officer/get_access()
 	return get_all_accesses()
@@ -31,7 +31,7 @@
 	idtype = /obj/item/weapon/card/id/gold
 	access = list() 			//See get_access()
 	outfit = /datum/outfit/job/military_police
-	skillsets = list("Captain" = /datum/skillset/captain)
+	skillsets = list("MP" = /datum/skillset/military_police)
 
 /datum/job/colonial_marines_event/mp/get_access()
 	return get_all_accesses()
@@ -54,7 +54,7 @@
 	idtype = /obj/item/weapon/card/id/gold
 	access = list() 			//See get_access()
 	outfit = /datum/outfit/job/field_surgeon
-	skillsets = list("Captain" = /datum/skillset/captain)
+	skillsets = list("FS" = /datum/skillset/field_surgeon)
 
 /datum/job/colonial_marines_event/field_surgeon/get_access()
 	return get_all_accesses()
@@ -70,7 +70,7 @@
 	idtype = /obj/item/weapon/card/id/gold
 	access = list() 			//See get_access()
 	outfit = /datum/outfit/job/marines_nurse
-	skillsets = list("Captain" = /datum/skillset/captain)
+	skillsets = list("Nurse" = /datum/skillset/marines_nurse)
 
 /datum/job/colonial_marines_event/nurse/post_equip(mob/living/carbon/human/H, visualsOnly = FALSE)
 	if(istype(H.wear_id, /obj/item/weapon/card/id)) // check id card
@@ -97,7 +97,7 @@
 	idtype = /obj/item/weapon/card/id/gold
 	access = list() 			//See get_access()
 	outfit = /datum/outfit/job/auxiliary_officer
-	skillsets = list("Captain" = /datum/skillset/captain)
+	skillsets = list("ASO" = /datum/skillset/auxiliary_officer)
 
 /datum/job/colonial_marines_event/auxiliary_officer/get_access()
 	return get_all_accesses()
@@ -113,7 +113,7 @@
 	idtype = /obj/item/weapon/card/id/gold
 	access = list() 			//See get_access()
 	outfit = /datum/outfit/job/marine
-	skillsets = list("Captain" = /datum/skillset/captain)
+	skillsets = list("Ordnance technician" = /datum/skillset/ordnance_technician)
 
 /datum/job/colonial_marines_event/mech_operator
 	title = JOB_MECH_OPERATOR
@@ -125,8 +125,8 @@
 	selection_color = "#d2fcff"
 	idtype = /obj/item/weapon/card/id/gold
 	access = list() 			//See get_access()
-	outfit = /datum/outfit/job/marine
-	skillsets = list("Captain" = /datum/skillset/captain)
+	outfit = /datum/outfit/job/marine/mech_operator
+	skillsets = list("Mech Operator" = /datum/skillset/mech_operator)
 
 /datum/job/colonial_marines_event/researcher
 	title = JOB_RESEARCHER
@@ -139,7 +139,7 @@
 	idtype = /obj/item/weapon/card/id/gold
 	access = list() 			//See get_access()
 	outfit = /datum/outfit/job/researcher
-	skillsets = list("Captain" = /datum/skillset/captain)
+	skillsets = list("Researcher" = /datum/skillset/researcher)
 
 
 
@@ -160,7 +160,7 @@
 	idtype = /obj/item/weapon/card/id/gold
 	access = list() 			//See get_access()
 	outfit = /datum/outfit/job/marine/squad_leader
-	skillsets = list("Captain" = /datum/skillset/captain)
+	skillsets = list("Squad Leader" = /datum/skillset/squad_leader)
 
 
 /datum/job/colonial_marines_event/alpha_smartgunner
@@ -174,7 +174,7 @@
 	idtype = /obj/item/weapon/card/id/gold
 	access = list() 			//See get_access()
 	outfit = /datum/outfit/job/marine
-	skillsets = list("Captain" = /datum/skillset/captain)
+	skillsets = list("Smartgunner" = /datum/skillset/weapon_specialist)
 
 
 /datum/job/colonial_marines_event/alpha_specialist
@@ -188,7 +188,7 @@
 	idtype = /obj/item/weapon/card/id/gold
 	access = list() 			//See get_access()
 	outfit = /datum/outfit/job/marine
-	skillsets = list("Captain" = /datum/skillset/captain)
+	skillsets = list("Weapon Specialist" = /datum/skillset/weapon_specialist)
 
 /datum/job/colonial_marines_event/alpha_specialist/post_equip(mob/living/carbon/human/H, visualsOnly = FALSE)
 	ADD_TRAIT(H, TRAIT_WEAPONS_SPECIALIST, INNATE_TRAIT)
@@ -205,7 +205,7 @@
 	idtype = /obj/item/weapon/card/id/gold
 	access = list() 			//See get_access()
 	outfit = /datum/outfit/job/marine
-	skillsets = list("Captain" = /datum/skillset/captain)
+	skillsets = list("Corpsman" = /datum/skillset/squad_medic)
 
 
 /datum/job/colonial_marines_event/alpha_technician
@@ -219,7 +219,7 @@
 	idtype = /obj/item/weapon/card/id/gold
 	access = list() 			//See get_access()
 	outfit = /datum/outfit/job/marine
-	skillsets = list("Captain" = /datum/skillset/captain)
+	skillsets = list("Technician" = /datum/skillset/squad_technician)
 
 
 /datum/job/colonial_marines_event/alpha_rifleman
@@ -233,7 +233,7 @@
 	idtype = /obj/item/weapon/card/id/gold
 	access = list() 			//See get_access()
 	outfit = /datum/outfit/job/marine
-	skillsets = list("Captain" = /datum/skillset/captain)
+	skillsets = list("Marine" = /datum/skillset/squad_marine)
 
 
 /datum/department/colonial_marines_event/bravo
@@ -253,7 +253,7 @@
 	idtype = /obj/item/weapon/card/id/gold
 	access = list() 			//See get_access()
 	outfit = /datum/outfit/job/marine
-	skillsets = list("Captain" = /datum/skillset/captain)
+	skillsets = list("Squad Leader" = /datum/skillset/squad_leader)
 
 
 /datum/job/colonial_marines_event/bravo_smartgunner
@@ -267,7 +267,7 @@
 	idtype = /obj/item/weapon/card/id/gold
 	access = list() 			//See get_access()
 	outfit = /datum/outfit/job/marine
-	skillsets = list("Captain" = /datum/skillset/captain)
+	skillsets = list("Smartgunner" = /datum/skillset/weapon_specialist)
 
 
 /datum/job/colonial_marines_event/bravo_specialist
@@ -281,7 +281,7 @@
 	idtype = /obj/item/weapon/card/id/gold
 	access = list() 			//See get_access()
 	outfit = /datum/outfit/job/marine
-	skillsets = list("Captain" = /datum/skillset/captain)
+	skillsets = list("Specialist" = /datum/skillset/weapon_specialist)
 
 /datum/job/colonial_marines_event/bravo_specialist/post_equip(mob/living/carbon/human/H, visualsOnly = FALSE)
 	ADD_TRAIT(H, TRAIT_WEAPONS_SPECIALIST, INNATE_TRAIT)
@@ -298,7 +298,7 @@
 	idtype = /obj/item/weapon/card/id/gold
 	access = list() 			//See get_access()
 	outfit = /datum/outfit/job/marine
-	skillsets = list("Captain" = /datum/skillset/captain)
+	skillsets = list("Corpsman" = /datum/skillset/squad_medic)
 
 /datum/job/colonial_marines_event/bravo_technician
 	title = JOB_BRAVO_TECHNICIAN
@@ -311,7 +311,7 @@
 	idtype = /obj/item/weapon/card/id/gold
 	access = list() 			//See get_access()
 	outfit = /datum/outfit/job/marine
-	skillsets = list("Captain" = /datum/skillset/captain)
+	skillsets = list("Technician" = /datum/skillset/squad_technician)
 
 /datum/job/colonial_marines_event/bravo_rifleman
 	title = JOB_BRAVO_RIFLEMAN
@@ -324,7 +324,7 @@
 	idtype = /obj/item/weapon/card/id/gold
 	access = list() 			//See get_access()
 	outfit = /datum/outfit/job/marine
-	skillsets = list("Captain" = /datum/skillset/captain)
+	skillsets = list("Marine" = /datum/skillset/squad_marine)
 
 /datum/department/colonial_marines_event/aliens
 	title = DEP_ALIENS

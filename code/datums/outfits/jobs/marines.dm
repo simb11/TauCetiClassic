@@ -61,7 +61,7 @@
 	name = "Tau Colonial Marines: Auxiliary Support Officer"
 
 	uniform = /obj/item/clothing/under/tactical/marinad/qm
-	suit = /obj/item/clothing/suit/armor/vest/aux
+	suit = /obj/item/clothing/suit/armor/vest/marines_light/aux
 	shoes = /obj/item/clothing/shoes/boots/combat
 	head = /obj/item/clothing/head/helmet/tactical/marinad/qm
 	glasses = /obj/item/clothing/glasses/sunglasses
@@ -89,11 +89,6 @@
 	back = /obj/item/weapon/storage/backpack/satchel
 
 
-
-
-
-
-
 /datum/outfit/job/marine
 	name = "Tau Colonial Marines: Marine"
 
@@ -108,3 +103,8 @@
 /datum/outfit/job/marine/squad_leader
 	name = "Tau Colonial Marines: Squad Leader"
 	head = /obj/item/clothing/head/helmet/tactical/marinad/leader
+
+/datum/outfit/job/marine/mech_operator
+	name = "Tau Colonial Marines: Mech Operator"
+
+	head = /obj/item/clothing/head/helmet/tactical/marinad/mechpilot
