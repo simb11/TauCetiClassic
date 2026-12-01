@@ -530,13 +530,6 @@
 	icon_state = "marines_sniper_armor"
 	slowdown = 0
 
-/obj/item/clothing/suit/armor/vest/marines_medium/sniper/atom_init()
-	. = ..()
-	flags = HEAR_TALK
-	var/obj/item/weapon/storage/internal/pockets
-	pockets = new/obj/item/weapon/storage/internal(src)
-	pockets.set_slots(slots = 5, slot_size = SIZE_TINY)
-
 /obj/item/clothing/suit/armor/vest/marines_heavy
 	name = "heavy infantry armor"
 	desc = "Тяжёлая пехотная броня ККП, эта громоздкая броня позволяет бойцу пережить пулемётную очередь."
@@ -548,7 +541,7 @@
 	slowdown = 0.5
 
 /obj/item/clothing/suit/armor/vest/marines_heavy/blastsuit
-	name = "Blast armor"
+	name = "blast armor"
 	desc = "Тяжёлый бронекомплект, обеспечивающий превосходную защиту от всевозможных (но не космических) угроз - в особенности от взрывов и осколков."
 	icon_state = "blastsuit"
 	item_state = "blastsuit"

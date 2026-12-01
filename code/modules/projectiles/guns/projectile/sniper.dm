@@ -15,6 +15,12 @@
 	var/bolt_open = FALSE
 	two_hand_weapon = TRUE
 
+/obj/item/weapon/gun/projectile/heavyrifle/shoot_live_shot(mob/living/user, atom/target)
+	var/datum/effect/effect/system/smoke_spread/bad/transparent/smoke = new
+	smoke.set_up(1, 0, get_turf(src))
+	smoke.start()
+	..()
+
 /obj/item/weapon/gun/projectile/heavyrifle/update_icon()
 	icon_state = "[initial(icon_state)][bolt_open ? "-open" : ""]"
 

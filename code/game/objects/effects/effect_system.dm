@@ -264,6 +264,16 @@ steam.start() -- spawns the effect
 		var/obj/item/projectile/beam/B = mover
 		B.damage = (B.damage/2)
 	return 1
+
+/obj/effect/effect/smoke/bad/transparent
+	time_to_live = 5 SECONDS
+	alpha = 125
+
+/obj/effect/effect/smoke/bad/transparent/atom_init()
+	. = ..()
+	set_opacity(FALSE)
+	animate(src, alpha = 0, time = time_to_live)
+
 /////////////////////////////////////////////
 // Sleep smoke
 /////////////////////////////////////////////
@@ -371,6 +381,8 @@ steam.start() -- spawns the effect
 /datum/effect/effect/system/smoke_spread/mustard
 	smoke_type = /obj/effect/effect/smoke/mustard
 
+/datum/effect/effect/system/smoke_spread/bad/transparent
+	smoke_type = /obj/effect/effect/smoke/bad/transparent
 
 /////////////////////////////////////////////
 //////// Attach an Ion trail to any object, that spawns when it moves (like for the jetpack)
